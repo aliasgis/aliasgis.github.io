@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web Apps Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta property="og:title" content="Web Apps Gallery" />
+  <meta property="og:description" content="내가 만든 웹앱 모음" />
+</head>
+<body>
+  <header class="wrap header">
+    <div>
+      <h1>Web Apps Gallery</h1>
+      <p class="sub">내가 만든 웹앱/데모/저장소를 한 곳에 정리</p>
+    </div>
+
+    <div class="controls">
+      <input id="q" class="input" placeholder="검색 (이름/설명/태그)" />
+      <select id="tag" class="select">
+        <option value="">태그 전체</option>
+      </select>
+      <select id="sort" class="select">
+        <option value="new">최신순</option>
+        <option value="old">오래된순</option>
+        <option value="az">이름 A→Z</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="grid" class="grid"></section>
+    <p id="empty" class="empty hidden">조건에 맞는 앱이 없습니다.</p>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© <span id="yy"></span> <span id="me">Your Name</span></span>
+    <span class="dot">•</span>
+    <a href="https://github.com/<your-id>" target="_blank" rel="noreferrer">GitHub</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

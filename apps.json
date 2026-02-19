@@ -1,0 +1,28 @@
+[
+  {
+    "title": "ecoAnalyst",
+    "desc": "Sentinel 기반 지수/변화탐지 웹앱",
+    "tags": [
+      "GEE",
+      "Remote Sensing",
+      "Dashboard"
+    ],
+    "demo": "https://ee-aliasgis.projects.earthengine.app/view/ecoanalyst",
+    "repo": "https://github.com/<your-id>/<repo-or-source>",
+    "thumb": "assets/app1.png",
+    "year": 2026
+  },
+  {
+    "title": "ForestBug",
+    "desc": "재선충 교란 탐지/분석 웹앱",
+    "tags": [
+      "GEE",
+      "Forest",
+      "Monitoring"
+    ],
+    "demo": "https://ee-aliasgis.projects.earthengine.app/view/forestbug",
+    "repo": "https://github.com/<your-id>/<repo-or-source>",
+    "thumb": "assets/app2.png",
+    "year": 2026
+  }
+]
